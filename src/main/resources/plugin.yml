@@ -1,0 +1,8 @@
+name: HorrorPlugin
+version: 1.0.0
+main: me.bashar.horror.HorrorPlugin
+api-version: '1.21'
+commands:
+  horror:
+    description: Trigger horror test effects
+    usage: /horror test
